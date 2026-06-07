@@ -1,0 +1,17 @@
+{
+  "name": "Aetherial",
+  "short_name": "Aetherial",
+  "description": "Spatial Cognition Test",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "background_color": "#fce4ec",
+  "theme_color": "#d81b60",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
